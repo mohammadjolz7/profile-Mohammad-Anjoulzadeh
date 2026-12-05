@@ -3,7 +3,7 @@ import type { Locale } from "@/i18n/config";
 import { locales } from "@/i18n/config";
 
 export const siteUrl = (
-  process.env.NEXT_PUBLIC_SITE_URL || "https://profile-mohammad-anjoulzadeh.vercel.app"
+  process.env.NEXT_PUBLIC_SITE_URL || "https://mohammad-anjoulzadeh.vercel.app"
 ).replace(/\/$/, "");
 
 /** Build page metadata with canonical + hreflang links. `path` is the part after /{locale}, e.g. "/blog". */
