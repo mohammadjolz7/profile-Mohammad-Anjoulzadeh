@@ -1,0 +1,23 @@
+[
+  {
+    "id": "n1",
+    "date": "2026-11-01",
+    "title": { "en": "[Your latest news headline]", "fa": "[تیتر آخرین خبر شما]" },
+    "text": {
+      "en": "[One sentence about a launch, a talk or a milestone, and why it matters.]",
+      "fa": "[یک جمله درباره‌ی یک انتشار، سخنرانی یا دستاورد و اهمیتش.]"
+    }
+  },
+  {
+    "id": "n2",
+    "date": "2026-09-15",
+    "title": { "en": "[An earlier update]", "fa": "[یک خبر قبل‌تر]" },
+    "text": { "en": "[One sentence about it.]", "fa": "[یک جمله درباره‌اش.]" }
+  },
+  {
+    "id": "n3",
+    "date": "2026-06-20",
+    "title": { "en": "[An older update]", "fa": "[یک خبر قدیمی‌تر]" },
+    "text": { "en": "[One sentence about it.]", "fa": "[یک جمله درباره‌اش.]" }
+  }
+]

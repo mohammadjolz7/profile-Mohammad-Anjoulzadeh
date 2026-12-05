@@ -1,0 +1,23 @@
+[
+  {
+    "id": "h1",
+    "kind": "trophy",
+    "year": "[Year]",
+    "title": { "en": "[Award or title]", "fa": "[عنوان جایزه]" },
+    "org": { "en": "[Organization]", "fa": "[سازمان یا رویداد]" }
+  },
+  {
+    "id": "h2",
+    "kind": "medal",
+    "year": "[Year]",
+    "title": { "en": "[Competition or program]", "fa": "[مسابقه یا برنامه]" },
+    "org": { "en": "[Placement]", "fa": "[رتبه]" }
+  },
+  {
+    "id": "h3",
+    "kind": "star",
+    "year": "[Year]",
+    "title": { "en": "[Certificate or recognition]", "fa": "[گواهی یا قدردانی]" },
+    "org": { "en": "[Issuer]", "fa": "[صادرکننده]" }
+  }
+]

@@ -1,0 +1,11 @@
+[
+  { "id": "g1", "src": "/gallery/g1.svg", "title": { "en": "Dashboard concept", "fa": "طرح داشبورد" } },
+  { "id": "g2", "src": "/gallery/g2.svg", "title": { "en": "Plant game screens", "fa": "صفحه‌های بازی گیاه" } },
+  { "id": "g3", "src": "/gallery/g3.svg", "title": { "en": "Booking flow", "fa": "فرآیند رزرو" } },
+  { "id": "g4", "src": "/gallery/g4.svg", "title": { "en": "Design system", "fa": "سیستم طراحی" } },
+  { "id": "g5", "src": "/gallery/g5.svg", "title": { "en": "Landing page sketch", "fa": "اسکچ لندینگ" } },
+  { "id": "g6", "src": "/gallery/g6.svg", "title": { "en": "Mobile prototype", "fa": "نمونه‌ی اولیه موبایل" } },
+  { "id": "g7", "src": "/gallery/g7.svg", "title": { "en": "Icon set", "fa": "مجموعه آیکون" } },
+  { "id": "g8", "src": "/gallery/g8.svg", "title": { "en": "Workspace", "fa": "میز کار" } },
+  { "id": "g9", "src": "/gallery/g9.svg", "title": { "en": "Conference talk", "fa": "سخنرانی" } }
+]

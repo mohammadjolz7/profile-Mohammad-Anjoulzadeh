@@ -1,0 +1,56 @@
+[
+  {
+    "slug": "my-digital-plant",
+    "title": { "en": "My Digital Plant", "fa": "گیاه دیجیتال من" },
+    "tagline": {
+      "en": "Grow and trade 3D plants on the blockchain.",
+      "fa": "پرورش و معامله‌ی گیاه سه‌بعدی روی بلاکچین."
+    },
+    "description": {
+      "en": "A game and marketplace app where players grow 3D plants and trade them on the dot.one blockchain. I designed the interface and built the app, from the plant-growing loop to the trading screens.",
+      "fa": "یک بازی و بازارچه که کاربران در آن گیاه سه‌بعدی پرورش می‌دهند و روی بلاکچین دات‌وان معامله می‌کنند. طراحی رابط و ساخت اپ، از چرخه‌ی رشد گیاه تا صفحه‌های معامله، با من بوده."
+    },
+    "type": "game",
+    "status": "in-progress",
+    "year": "2026",
+    "mascot": "plant",
+    "stack": ["React Native", "TypeScript", "Blockchain", "Three.js"],
+    "links": { "live": "", "source": "" }
+  },
+  {
+    "slug": "karbel",
+    "title": { "en": "Karbel", "fa": "کاربل" },
+    "tagline": {
+      "en": "An appointment marketplace for service providers.",
+      "fa": "بازارچه‌ی نوبت‌دهی برای ارائه‌دهندگان خدمات."
+    },
+    "description": {
+      "en": "A website where customers find service providers and book appointments online. It has a bilingual interface, provider profiles and a booking flow that works well on phones.",
+      "fa": "وب‌سایتی که مشتری‌ها در آن ارائه‌دهنده‌ی خدمات را پیدا می‌کنند و آنلاین نوبت می‌گیرند. رابط دو زبانه، پروفایل ارائه‌دهندگان و فرآیند رزرو سازگار با موبایل دارد."
+    },
+    "type": "web",
+    "status": "in-progress",
+    "year": "2026",
+    "mascot": "calendar",
+    "stack": ["Next.js", "TypeScript", "PostgreSQL", "Tailwind CSS"],
+    "links": { "live": "", "source": "" }
+  },
+  {
+    "slug": "personal-portfolio",
+    "title": { "en": "Personal Portfolio", "fa": "وب‌سایت شخصی" },
+    "tagline": {
+      "en": "This site: animated, bilingual and fast.",
+      "fa": "همین سایت: متحرک، دو زبانه و سریع."
+    },
+    "description": {
+      "en": "My portfolio, built with Next.js and Tailwind. It has Persian and English versions with proper right-to-left layout, animated characters, a blog, a gallery and a contact form with its own backend.",
+      "fa": "وب‌سایت شخصی من با Next.js و Tailwind. نسخه‌ی فارسی و انگلیسی با چیدمان درست راست‌به‌چپ، کاراکترهای متحرک، بلاگ، گالری و فرم تماس با بک‌اند اختصاصی دارد."
+    },
+    "type": "web",
+    "status": "finished",
+    "year": "2026",
+    "mascot": "browser",
+    "stack": ["Next.js", "TypeScript", "Tailwind CSS", "Node.js"],
+    "links": { "live": "", "source": "" }
+  }
+]
