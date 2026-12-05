@@ -24,7 +24,12 @@ export const dynamic = "force-dynamic";
 
 export function generateMetadata({ params }: { params: { locale: string } }): Metadata {
   const locale = requireLocale(params.locale);
-  return meta(locale, "", site.name[locale], getDictionary(locale).meta.description);
+const title =
+  locale === "fa"
+    ? "محمد انجول زاده | برنامه‌نویس و توسعه‌دهنده وب"
+    : "Mohammad Anjoulzadeh | Programmer & Web Developer";
+
+return meta(locale, "", title, getDictionary(locale).meta.description);
 }
 
 export default async function HomePage({ params }: { params: { locale: string } }) {
@@ -42,7 +47,12 @@ export default async function HomePage({ params }: { params: { locale: string } 
     jobTitle: site.role.en,
     url: `${siteUrl}/${locale}`,
     image: `${siteUrl}/images/portrait.jpg`,
-    sameAs: Object.values(site.socials),
+   sameAs: [
+  site.socials.github,
+  site.socials.linkedin,
+  site.socials.telegram,
+  site.socials.youtube,
+],
   };
 
   return (

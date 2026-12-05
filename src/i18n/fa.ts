@@ -2,9 +2,9 @@ import type { Dict } from "./en";
 
 const fa: Dict = {
   meta: {
-    description:
-      "نمونه‌کارهای محمد انجوزاده، توسعه‌دهنده‌ی فول‌استک وب و طراح UI/UX از ایران.",
-  },
+  description:
+    "محمد انجول زاده، برنامه‌نویس و توسعه‌دهنده وب و طراح UI/UX از ایران. آشنایی با JavaScript، React، Next.js و React Native؛ مشاهده نمونه‌کارها، پروژه‌ها و مهارت‌های من.",
+},
   nav: {
     home: "خانه",
     about: "درباره من",

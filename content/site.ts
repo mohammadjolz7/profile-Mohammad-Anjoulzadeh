@@ -5,12 +5,12 @@ import type { L } from "@/i18n/config";
  * Search the project for "[" and "example.com" to find the placeholders you still need to replace.
  */
 export const site = {
-  name: { en: "Mohammad Anjouzadeh", fa: "محمد انجول زاده" } as L,
+  name: { en: "Mohammad Anjoulzadeh", fa: "محمد انجول زاده" } as L,
   initials: "MZ",
   role: { en: "Web Developer & UI/UX Designer", fa: "توسعه‌دهنده وب و طراح UI/UX" } as L,
   location: { en: "Iran", fa: "ایران" } as L,
   email: "anjwlzahmm@gmail.com",
-  resume: "/resume/Mohammad-Anjouzadeh-Resume.pdf",
+  resume: "/resume/Mohammad-Anjoulzadeh-Resume.pdf",
   socials: {
     github: "https://github.com/mohammadjolz7",
     linkedin: "https://www.linkedin.com/in/%D9%85%D8%AD%D9%85%D8%AF-%D8%A7%D9%86%D8%AC%D9%88%D9%84-%D8%B2%D8%A7%D8%AF%D9%87-246353232/",

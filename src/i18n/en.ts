@@ -1,8 +1,8 @@
 const en = {
   meta: {
-    description:
-      "Portfolio of Mohammad Anjouzadeh, full-stack web developer and UI/UX designer from Iran.",
-  },
+  description:
+    "Mohammad Anjoulzadeh is a programmer, web developer, and UI/UX designer from Iran, working with JavaScript, React, Next.js, and React Native. Explore his projects, skills, and portfolio.",
+},
   nav: {
     home: "Home",
     about: "About",
