@@ -2,7 +2,9 @@ import type { Metadata } from "next";
 import type { Locale } from "@/i18n/config";
 import { locales } from "@/i18n/config";
 
-export const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000").replace(/\/$/, "");
+export const siteUrl = (
+  process.env.NEXT_PUBLIC_SITE_URL || "https://profile-mohammad-anjoulzadeh.vercel.app"
+).replace(/\/$/, "");
 
 /** Build page metadata with canonical + hreflang links. `path` is the part after /{locale}, e.g. "/blog". */
 export function buildMetadata(opts: {
