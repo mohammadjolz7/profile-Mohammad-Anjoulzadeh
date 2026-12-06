@@ -4,7 +4,7 @@ import { getPostSlugs, projects } from "@/lib/content";
 import { siteUrl } from "@/lib/seo";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const paths = ["", "/about", "/skills", "/projects", "/blog", "/news", "/gallery", "/contact"];
+const paths = ["", "/about", "/skills", "/projects", "/blog", "/gallery", "/contact"];
   paths.push(...projects.map((p) => `/projects/${p.slug}`), ...getPostSlugs().map((s) => `/blog/${s}`));
   return paths.flatMap((p) =>
     locales.map((l) => ({

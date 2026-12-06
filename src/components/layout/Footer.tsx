@@ -13,7 +13,6 @@ export default function Footer({ locale, dict, name, initials }: Props) {
     ["skills", "/skills"],
     ["projects", "/projects"],
     ["blog", "/blog"],
-    ["news", "/news"],
     ["gallery", "/gallery"],
     ["contact", "/contact"],
   ] as const;
